@@ -3,25 +3,25 @@
   <rect width="295" height="267" rx="6" fill="#1a1b27"/>
   <text x="25" y="35" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#70a5fd">Top Languages</text>
   <text x="25" y="65" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">Python</text>
-  <text x="270" y="65" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">46.5%</text>
+  <text x="270" y="65" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">47.1%</text>
   <rect x="25" y="71" width="245" height="6" rx="3" fill="#2a2b3d"/>
-  <rect x="25" y="71" width="113.9" height="6" rx="3" fill="#38bdae"/>
+  <rect x="25" y="71" width="115.5" height="6" rx="3" fill="#38bdae"/>
   <text x="25" y="99" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">JavaScript</text>
-  <text x="270" y="99" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">28.5%</text>
+  <text x="270" y="99" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">28.2%</text>
   <rect x="25" y="105" width="245" height="6" rx="3" fill="#2a2b3d"/>
-  <rect x="25" y="105" width="69.9" height="6" rx="3" fill="#38bdae"/>
+  <rect x="25" y="105" width="69.1" height="6" rx="3" fill="#38bdae"/>
   <text x="25" y="133" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">HTML</text>
-  <text x="270" y="133" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">12.7%</text>
+  <text x="270" y="133" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">12.6%</text>
   <rect x="25" y="139" width="245" height="6" rx="3" fill="#2a2b3d"/>
-  <rect x="25" y="139" width="31.1" height="6" rx="3" fill="#38bdae"/>
+  <rect x="25" y="139" width="30.8" height="6" rx="3" fill="#38bdae"/>
   <text x="25" y="167" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">CSS</text>
   <text x="270" y="167" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">6.6%</text>
   <rect x="25" y="173" width="245" height="6" rx="3" fill="#2a2b3d"/>
-  <rect x="25" y="173" width="16.3" height="6" rx="3" fill="#38bdae"/>
+  <rect x="25" y="173" width="16.1" height="6" rx="3" fill="#38bdae"/>
   <text x="25" y="201" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">Shell</text>
   <text x="270" y="201" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">4.4%</text>
   <rect x="25" y="207" width="245" height="6" rx="3" fill="#2a2b3d"/>
-  <rect x="25" y="207" width="10.9" height="6" rx="3" fill="#38bdae"/>
+  <rect x="25" y="207" width="10.8" height="6" rx="3" fill="#38bdae"/>
   <text x="25" y="235" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">C</text>
   <text x="270" y="235" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#787c99" text-anchor="end">0.9%</text>
   <rect x="25" y="241" width="245" height="6" rx="3" fill="#2a2b3d"/>
